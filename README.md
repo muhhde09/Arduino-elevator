@@ -1,2 +1,2 @@
 # Arduino-elevator
-An Arduino elevator made with hand an controlled by Arduino Mega 
+An Arduino elevator made with hand and controlled by Arduino Mega 
